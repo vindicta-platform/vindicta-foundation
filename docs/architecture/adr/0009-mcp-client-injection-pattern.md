@@ -55,7 +55,7 @@ The `swarm_startup.py` module will be responsible for instantiating and injectin
 
 ## References
 
-- [NexusClient injection](file:///~/vindicta-playground/Vindicta-Agents/src/vindicta_agents/nexus/client.py)
-- [Swarm startup](file:///~/vindicta-playground/Vindicta-Agents/src/vindicta_agents/swarm_startup.py)
+- [NexusClient injection](https://github.com/vindicta-platform/Vindicta-Agents/blob/main/src/vindicta_agents/nexus/client.py)
+- [Swarm startup](https://github.com/vindicta-platform/Vindicta-Agents/blob/main/src/vindicta_agents/swarm_startup.py)
 - [LangGraph RunnableConfig docs](https://langchain-ai.github.io/langgraph/concepts/low_level/#runnableconfig)
-- [010-mcp-client-integration spec](file:///~/vindicta-playground/Vindicta-Agents/specs/010-mcp-client-integration/spec.md)
+- [010-mcp-client-integration spec](https://github.com/vindicta-platform/Vindicta-Agents/blob/main/specs/010-mcp-client-integration/spec.md)

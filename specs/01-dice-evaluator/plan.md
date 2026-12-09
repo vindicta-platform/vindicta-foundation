@@ -1,6 +1,6 @@
 # Implementation Plan: dice-evaluator
 
-**Branch**: `feat/dice-evaluator` | **Date**: 2026-02-22 | **Spec**: [spec.md](file:///~/Github/vindicta-platform/vindicta-foundation/.worktrees/dice-evaluator/specs/01-dice-evaluator/spec.md)
+**Branch**: `feat/dice-evaluator` | **Date**: 2026-02-22 | **Spec**: [spec.md](./spec.md)
 **Input**: Feature specification from `/specs/01-dice-evaluator/spec.md`
 
 ## Summary

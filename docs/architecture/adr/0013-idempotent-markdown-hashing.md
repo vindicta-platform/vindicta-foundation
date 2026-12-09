@@ -44,4 +44,4 @@ All ingested content MUST enforce idempotency through the cryptographic hashing 
 
 ## References
 
-- [005-rag-pipeline spec](file:///~/vindicta-playground/vindicta-foundation/specs/005-rag-pipeline/spec.md)
+- [005-rag-pipeline spec](../../../specs/005-rag-pipeline/spec.md)
