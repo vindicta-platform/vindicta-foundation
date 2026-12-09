@@ -120,7 +120,7 @@ All implementations approved by architecture review with 100% Constitution compl
 
 ## References
 
-- [Platform Constitution v2.7.0](../../../.specify/memory/constitution.md)
+- [Platform Constitution v2.7.0](https://github.com/vindicta-platform/vindicta-foundation/blob/main/.specify/memory/constitution.md)
 - [Agent-Auditor-SDK Rate Limiter PR #12](https://github.com/vindicta-platform/Agent-Auditor-SDK/pull/12)
 - Architecture Review - Week 1 (internal session artifact)
 - [6-Week Roadmap Schedule](https://github.com/vindicta-platform/.github/blob/main/ROADMAP.md)

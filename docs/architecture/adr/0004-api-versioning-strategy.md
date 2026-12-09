@@ -149,5 +149,5 @@ app.include_router(v1_router, prefix="/api/v1")
 
 - [OpenAPI 3.0 Spec](https://github.com/vindicta-platform/Vindicta-API/blob/main/docs/openapi.yaml)
 - [REST API Versioning Best Practices](https://restfulapi.net/versioning/)
-- [Platform Constitution v2.7.0](../../../.specify/memory/constitution.md)
+- [Platform Constitution v2.7.0](https://github.com/vindicta-platform/vindicta-foundation/blob/main/.specify/memory/constitution.md)
 - [Vindicta-API README](https://github.com/vindicta-platform/Vindicta-API/blob/main/README.md)

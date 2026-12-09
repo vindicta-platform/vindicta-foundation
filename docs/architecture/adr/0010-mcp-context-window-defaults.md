@@ -62,5 +62,5 @@ Token estimation uses a simple heuristic: `len(content) // 4` (roughly 4 charact
 ## References
 
 - [010-mcp-client-integration spec](https://github.com/vindicta-platform/Vindicta-Agents/blob/main/specs/010-mcp-client-integration/spec.md)
-- [005-rag-pipeline spec](../../../specs/005-rag-pipeline/spec.md) — defines chunk structure and scoring
+- [005-rag-pipeline spec](https://github.com/vindicta-platform/vindicta-foundation/blob/main/specs/005-rag-pipeline/spec.md) — defines chunk structure and scoring
 - [Gemini 1.5 Flash context window](https://ai.google.dev/gemini-api/docs/models#gemini-1.5-flash)

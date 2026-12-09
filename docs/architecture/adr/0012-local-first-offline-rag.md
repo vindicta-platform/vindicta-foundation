@@ -41,4 +41,4 @@ The RAG pipeline MUST be implemented using purely local, embedded, and "cost-fre
 
 ## References
 
-- [005-rag-pipeline spec](../../../specs/005-rag-pipeline/spec.md)
+- [005-rag-pipeline spec](https://github.com/vindicta-platform/vindicta-foundation/blob/main/specs/005-rag-pipeline/spec.md)

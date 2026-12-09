@@ -40,4 +40,4 @@ All external tool interfaces—starting with the RAG Pipeline's `search_40k_rule
 ## References
 
 - [Model Context Protocol Specification](https://modelcontextprotocol.io/)
-- [005-rag-pipeline spec](../../../specs/005-rag-pipeline/spec.md)
+- [005-rag-pipeline spec](https://github.com/vindicta-platform/vindicta-foundation/blob/main/specs/005-rag-pipeline/spec.md)
