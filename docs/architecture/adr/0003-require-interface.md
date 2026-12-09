@@ -120,8 +120,8 @@ All implementations approved by architecture review with 100% Constitution compl
 
 ## References
 
-- [Platform Constitution v2.7.0](file:///.specify/memory/constitution.md)
+- [Platform Constitution v2.7.0](https://github.com/vindicta-platform/vindicta-foundation/blob/main/.specify/memory/constitution.md)
 - [Agent-Auditor-SDK Rate Limiter PR #12](https://github.com/vindicta-platform/Agent-Auditor-SDK/pull/12)
-- [Architecture Review - Week 1](file:///~/.gemini/antigravity/brain/15a9e296-a3eb-4686-89ec-bdd29f3b1d67/architecture_review_week1.md)
+- Architecture Review - Week 1 (internal session artifact)
 - [6-Week Roadmap Schedule](https://github.com/vindicta-platform/.github/blob/main/ROADMAP.md)
 - [Agent Team Charter v2.1](https://github.com/vindicta-platform/Vindicta-Agents/blob/main/agents/shared/TEAM_CHARTER.md)

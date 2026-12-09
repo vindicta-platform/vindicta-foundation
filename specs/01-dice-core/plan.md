@@ -1,6 +1,6 @@
 # Implementation Plan: dice-core
 
-**Branch**: `feat/dice-core` | **Date**: 2026-02-22 | **Spec**: [spec.md](file:///~/Github/vindicta-platform/vindicta-foundation/.worktrees/dice-core/specs/01-dice-core/spec.md)  
+**Branch**: `feat/dice-core` | **Date**: 2026-02-22 | **Spec**: [spec.md](./spec.md)  
 **Input**: Feature specification from `/specs/01-dice-core/spec.md`
 
 ## Summary
